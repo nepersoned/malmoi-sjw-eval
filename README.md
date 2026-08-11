@@ -33,17 +33,44 @@ not ours to grant, so this repository ships **identifiers instead of text**. Omi
 - the `idx_person` expert annotation spans used to build the scoring gold;
 - the few-shot exemplars, which are verbatim excerpts of the human translation — they are
   referenced by document id;
-- the person-name knowledge base, pending confirmation of its licensing terms. Scripts that read
-  it will need it supplied locally.
+- the person-name knowledge base, **pending confirmation of its Korea Open Government Licence
+  terms**. It appears to be a derivative of an existing person database, so we are not
+  redistributing it until that is settled; it will be included here if permitted.
+  `code/crawl_groundtruth_v2.py` and `code/build_ner_gold.py` both require it and expect it at
+  `data/kb/` — supply it locally to run them.
 
 Two consequences for the released outputs:
 
 1. The `reference` field (human translation) was **removed from every record** — 6,784 in total.
-2. Where a model **copied the source instead of translating it**, runs of 8 or more Han characters
-   are replaced by `⟨cjk-run:N⟩` and the record carries `source_echo_masked`. This affects 189
-   records, overwhelmingly from the weakest model (Qwen3-4B: 161 of them). Entity scoring is
-   unaffected, since it matches Korean readings. That the weak model echoes its input at this rate
-   is itself one of the observations in the paper.
+2. Where a model **copied the source instead of translating it**, the source text is masked. The
+   rule is stated in full below so that the edit is auditable rather than arbitrary.
+
+### The masking rule
+
+Applied to the `hypothesis` field of every record in `outputs/`:
+
+```python
+re.sub(r'[\u4e00-\u9fff]{8,}', lambda m: f'⟨cjk-run:{len(m.group())}⟩', hypothesis)
+```
+
+Every run of **eight or more consecutive Han characters** (U+4E00-U+9FFF) is replaced by
+`⟨cjk-run:N⟩`, where `N` is the length of the removed run. Affected records carry
+`source_echo_masked`, the number of runs masked in that record. Nothing else is altered: shorter
+Han sequences, all Hangul, and all other fields are untouched.
+
+This affects **189 of 4,576 records**, overwhelmingly from the weakest model — Qwen3-4B accounts
+for 161. The echo rate is itself one of the paper's observations, which is why the records are kept
+and counted rather than dropped.
+
+### Replication caveat
+
+**Entity accuracy (ETS) reproduces exactly** from these files: scoring matches Korean readings, and
+masking removes only Han characters.
+
+**BLEU does not.** For the 189 masked records, BLEU cannot be recomputed from the released files.
+The BLEU figures in the paper were computed **before** masking and are the reference values; a
+recomputation over `outputs/` will differ on those records. The unmasked outputs are available to
+reviewers on request.
 
 ## Reproducing
 
