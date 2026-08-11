@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="500" viewBox="0 0 780 500" font-family="Charter, Georgia, 'Times New Roman', serif">
+<rect width="780" height="500" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><pattern id="hatch" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="6" stroke="#999" stroke-width="1.6"/></pattern></defs>
+<text x="20" y="26" font-size="13.5" font-weight="bold">Figure 2. The injection and scoring pipelines, and the segment where they still share a resource.</text>
+<rect x="20" y="44" width="350" height="26" fill="#f2f2f2" stroke="#222" stroke-width="1.1"/>
+<text x="195" y="62" font-size="12.5" text-anchor="middle" font-weight="bold">INJECTION — what a deployed archive actually has</text>
+<rect x="410" y="44" width="350" height="26" fill="#f2f2f2" stroke="#222" stroke-width="1.1"/>
+<text x="585" y="62" font-size="12.5" text-anchor="middle" font-weight="bold">SCORING — the independent gold</text>
+<rect x="20" y="88" width="350" height="44" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="195.0" y="109" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">Source text (Hanja)</text>
+<rect x="410" y="88" width="350" height="44" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="585.0" y="109" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">Source text (Hanja)</text>
+<line x1="195" y1="132" x2="195" y2="152" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<line x1="585" y1="132" x2="585" y2="152" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<rect x="20" y="156" width="350" height="52" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="195.0" y="177" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">SillokBERT-NER</text>
+<text x="195.0" y="193" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">automatic extraction — 764 mentions</text>
+<rect x="410" y="156" width="350" height="52" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="585.0" y="177" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">NIKH expert annotation (idx_person)</text>
+<text x="585.0" y="193" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">human tagging — 527 scored mentions</text>
+<line x1="195" y1="208" x2="195" y2="228" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<line x1="585" y1="208" x2="585" y2="228" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<rect x="150" y="232" width="480" height="46" rx="3" fill="url(#hatch)" stroke="#222" stroke-width="1.5"/>
+<rect x="150" y="232" width="480" height="46" rx="3" fill="#fff" fill-opacity="0.72" stroke="none"/>
+<text x="390" y="252" font-size="12.5" text-anchor="middle" font-weight="bold">SHARED: person-name KB + hanja library</text>
+<text x="390" y="269" font-size="11.5" text-anchor="middle" fill="#444">33,002 mapping entries — attaches the Korean reading on both sides</text>
+<line x1="195" y1="278" x2="195" y2="300" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<line x1="585" y1="278" x2="585" y2="300" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<rect x="20" y="304" width="350" height="46" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="195.0" y="325" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">385 injected mentions</text>
+<text x="195.0" y="341" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">placed verbatim in the prompt</text>
+<rect x="410" y="304" width="350" height="46" rx="3" fill="#fff" stroke="#222" stroke-width="1.3"/>
+<text x="585.0" y="325" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">527 scored mentions</text>
+<text x="585.0" y="341" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">515 after single-character removal</text>
+<line x1="195" y1="350" x2="195" y2="380" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<line x1="560" y1="350" x2="330" y2="380" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<line x1="600" y1="350" x2="600" y2="380" stroke="#222" stroke-width="1.2" marker-end="url(#b)"/>
+<rect x="20" y="384" width="350" height="66" rx="3" fill="#f6f6f6" stroke="#222" stroke-width="1.3"/>
+<text x="195.0" y="405" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">OVERLAP — 363 (68.9%)</text>
+<text x="195.0" y="421" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">injected and scored: the loop persists</text>
+<text x="195.0" y="437" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">reading matches human translation 97.8%</text>
+<rect x="410" y="384" width="350" height="66" rx="3" fill="#fff" stroke="#222" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="585.0" y="405" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">INDEPENDENT — 164 (31.1%)</text>
+<text x="585.0" y="421" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">scored but never injected: capability only</text>
+<text x="585.0" y="437" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">only 4.3% KB-registered</text>
+<text x="20" y="472" font-size="11.5" fill="#555" font-style="italic">The pipelines are separate in their entity sets but not in the resource that supplies the reading —</text>
+<text x="20" y="489" font-size="11.5" fill="#555" font-style="italic">which is why the loop survives on 68.9% of the gold.</text>
+</svg>

@@ -1,0 +1,5133 @@
+{
+ "SJW-A22030150-00600": [],
+ "SJW-A18120070-00200": [],
+ "SJW-A22080070-00200": [],
+ "SJW-A16120220-01600": [
+  {
+   "hanja": "鄭太和",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": "정태화"
+  }
+ ],
+ "SJW-A04050150-00200": [
+  {
+   "hanja": "姜碩期",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": "강석기"
+  }
+ ],
+ "SJW-A11100030-00400": [
+  {
+   "hanja": "金慶徵",
+   "tag": "PER",
+   "score": 0.988,
+   "kb_korean": "김경징"
+  }
+ ],
+ "SJW-A09060100-00200": [
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9843,
+   "kb_korean": null
+  },
+  {
+   "hanja": "滿月介",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安州",
+   "tag": "LOC",
+   "score": 0.9892,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22110180-00200": [],
+ "SJW-A06030240-00400": [
+  {
+   "hanja": "鴨江",
+   "tag": "LOC",
+   "score": 0.9865,
+   "kb_korean": null
+  },
+  {
+   "hanja": "胡人",
+   "tag": "LOC",
+   "score": 0.8759,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18040020-00200": [],
+ "SJW-A11100020-00700": [
+  {
+   "hanja": "金",
+   "tag": "LOC",
+   "score": 0.9805,
+   "kb_korean": null
+  },
+  {
+   "hanja": "胡",
+   "tag": "LOC",
+   "score": 0.933,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26010140-00800": [
+  {
+   "hanja": "兪榥",
+   "tag": "PER",
+   "score": 0.7656,
+   "kb_korean": "유황"
+  }
+ ],
+ "SJW-A17050290-00200": [],
+ "SJW-A21090070-00200": [],
+ "SJW-A05020140-00400": [
+  {
+   "hanja": "鄭承澤",
+   "tag": "PER",
+   "score": 0.9993,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17020260-00600": [
+  {
+   "hanja": "梁禮男",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.9719,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A12030170-01000": [],
+ "SJW-A26040190-01100": [
+  {
+   "hanja": "黃緝",
+   "tag": "PER",
+   "score": 0.9944,
+   "kb_korean": "황집"
+  }
+ ],
+ "SJW-A06030080-01100": [
+  {
+   "hanja": "蔡命俊",
+   "tag": "PER",
+   "score": 0.9722,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09060090-00200": [
+  {
+   "hanja": "趙絅",
+   "tag": "PER",
+   "score": 0.995,
+   "kb_korean": "조경"
+  }
+ ],
+ "SJW-A21100060-01000": [
+  {
+   "hanja": "徐景雨",
+   "tag": "PER",
+   "score": 0.995,
+   "kb_korean": "서경우"
+  }
+ ],
+ "SJW-A22070200-01300": [],
+ "SJW-A17040120-00400": [
+  {
+   "hanja": "沈悅",
+   "tag": "PER",
+   "score": 0.9895,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03110140-00600": [],
+ "SJW-A10060260-00500": [
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9556,
+   "kb_korean": "김남중"
+  },
+  {
+   "hanja": "李元翼",
+   "tag": "PER",
+   "score": 0.9639,
+   "kb_korean": "이원익"
+  }
+ ],
+ "SJW-A10120010-00500": [
+  {
+   "hanja": "金自點",
+   "tag": "PER",
+   "score": 0.9448,
+   "kb_korean": "김자점"
+  }
+ ],
+ "SJW-A09020070-00300": [
+  {
+   "hanja": "權大進",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": null
+  },
+  {
+   "hanja": "繼",
+   "tag": "PER",
+   "score": 0.988,
+   "kb_korean": null
+  },
+  {
+   "hanja": "絡",
+   "tag": "PER",
+   "score": 0.9634,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17080070-01100": [],
+ "SJW-A20120080-00200": [
+  {
+   "hanja": "豐基",
+   "tag": "LOC",
+   "score": 0.9738,
+   "kb_korean": null
+  },
+  {
+   "hanja": "趙璞",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "조박"
+  }
+ ],
+ "SJW-A21070250-00200": [
+  {
+   "hanja": "任絖",
+   "tag": "PER",
+   "score": 0.9903,
+   "kb_korean": "임광"
+  },
+  {
+   "hanja": "鄭祥",
+   "tag": "PER",
+   "score": 0.9919,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.9828,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴希福",
+   "tag": "PER",
+   "score": 0.9917,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A12110070-00200": [],
+ "SJW-A07010170-00700": [
+  {
+   "hanja": "李溟運",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "泰川",
+   "tag": "LOC",
+   "score": 0.9918,
+   "kb_korean": null
+  },
+  {
+   "hanja": "成戒愼",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09060080-01100": [
+  {
+   "hanja": "姜碩期",
+   "tag": "PER",
+   "score": 0.9951,
+   "kb_korean": "강석기"
+  }
+ ],
+ "SJW-A20070180-00200": [],
+ "SJW-A20111130-00300": [
+  {
+   "hanja": "元宗大王",
+   "tag": "PER",
+   "score": 0.9915,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17110030-00800": [
+  {
+   "hanja": "昇平府院君",
+   "tag": "PER",
+   "score": 0.9908,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金瑬",
+   "tag": "PER",
+   "score": 0.988,
+   "kb_korean": "김류"
+  }
+ ],
+ "SJW-A10070060-00100": [
+  {
+   "hanja": "慶德宮",
+   "tag": "LOC",
+   "score": 0.9956,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18070170-00900": [
+  {
+   "hanja": "開城",
+   "tag": "LOC",
+   "score": 0.9806,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9991,
+   "kb_korean": "김남중"
+  }
+ ],
+ "SJW-A17110270-02800": [
+  {
+   "hanja": "朴守弘",
+   "tag": "PER",
+   "score": 0.931,
+   "kb_korean": "박수홍"
+  }
+ ],
+ "SJW-A03040250-01900": [],
+ "SJW-A05060010-01000": [
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9989,
+   "kb_korean": "김남중"
+  }
+ ],
+ "SJW-A22120040-01400": [
+  {
+   "hanja": "洪瑞鳳",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "홍서봉"
+  }
+ ],
+ "SJW-A26040170-01600": [
+  {
+   "hanja": "申翊全",
+   "tag": "PER",
+   "score": 0.8999,
+   "kb_korean": "신익전"
+  }
+ ],
+ "SJW-A27030020-00200": [],
+ "SJW-A23070080-00400": [
+  {
+   "hanja": "南陽",
+   "tag": "LOC",
+   "score": 0.6038,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18110200-01100": [
+  {
+   "hanja": "申敏一",
+   "tag": "PER",
+   "score": 0.9527,
+   "kb_korean": "신민일"
+  }
+ ],
+ "SJW-A19110220-00800": [
+  {
+   "hanja": "慶尙",
+   "tag": "LOC",
+   "score": 0.9906,
+   "kb_korean": null
+  },
+  {
+   "hanja": "寧海公",
+   "tag": "PER",
+   "score": 0.9236,
+   "kb_korean": null
+  },
+  {
+   "hanja": "趙錫胤",
+   "tag": "PER",
+   "score": 0.9929,
+   "kb_korean": "조석윤"
+  }
+ ],
+ "SJW-A05030230-00200": [],
+ "SJW-A03020260-00700": [
+  {
+   "hanja": "李彦英",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": "이언영"
+  },
+  {
+   "hanja": "沈長世",
+   "tag": "PER",
+   "score": 0.9974,
+   "kb_korean": "심장세"
+  }
+ ],
+ "SJW-A12070120-00300": [
+  {
+   "hanja": "洪瑞鳳",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "홍서봉"
+  },
+  {
+   "hanja": "尹毅立",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "윤의립"
+  },
+  {
+   "hanja": "韓必遠",
+   "tag": "PER",
+   "score": 0.997,
+   "kb_korean": "한필원"
+  },
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": "김남중"
+  }
+ ],
+ "SJW-A23070250-00300": [
+  {
+   "hanja": "靈巖",
+   "tag": "LOC",
+   "score": 0.9832,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金壽奎",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09030190-01100": [
+  {
+   "hanja": "柳之煥",
+   "tag": "PER",
+   "score": 0.9981,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭振",
+   "tag": "PER",
+   "score": 0.995,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.7878,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A06060270-00200": [
+  {
+   "hanja": "金槃",
+   "tag": "PER",
+   "score": 0.988,
+   "kb_korean": "김반"
+  }
+ ],
+ "SJW-A25010100-00200": [],
+ "SJW-A16010100-00100": [
+  {
+   "hanja": "昌慶宮",
+   "tag": "LOC",
+   "score": 0.992,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26080070-00200": [],
+ "SJW-A18070230-01800": [
+  {
+   "hanja": "洪瑞鳳",
+   "tag": "PER",
+   "score": 0.9928,
+   "kb_korean": "홍서봉"
+  }
+ ],
+ "SJW-A19090120-00500": [
+  {
+   "hanja": "木川",
+   "tag": "LOC",
+   "score": 0.9772,
+   "kb_korean": null
+  },
+  {
+   "hanja": "閔希遠",
+   "tag": "PER",
+   "score": 0.9823,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A12020110-00200": [],
+ "SJW-A22020250-00600": [],
+ "SJW-A17100180-01300": [
+  {
+   "hanja": "睦性善",
+   "tag": "PER",
+   "score": 0.9766,
+   "kb_korean": "목성선"
+  }
+ ],
+ "SJW-A16090020-00600": [
+  {
+   "hanja": "柳淰",
+   "tag": "PER",
+   "score": 0.9932,
+   "kb_korean": "유심"
+  }
+ ],
+ "SJW-A25080100-00500": [
+  {
+   "hanja": "孝善",
+   "tag": "PER",
+   "score": 0.7955,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳景緝",
+   "tag": "PER",
+   "score": 0.9821,
+   "kb_korean": "유경집"
+  }
+ ],
+ "SJW-A21030060-00600": [],
+ "SJW-A18010050-00200": [],
+ "SJW-A16060020-00300": [
+  {
+   "hanja": "李時白",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "이시백"
+  },
+  {
+   "hanja": "南漢山城",
+   "tag": "LOC",
+   "score": 0.9797,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09050130-01700": [],
+ "SJW-A09050070-00200": [],
+ "SJW-A05050290-00200": [],
+ "SJW-A07010010-00400": [
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9858,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金",
+   "tag": "LOC",
+   "score": 0.9804,
+   "kb_korean": null
+  },
+  {
+   "hanja": "義州",
+   "tag": "LOC",
+   "score": 0.99,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A07020090-00800": [
+  {
+   "hanja": "金起宗",
+   "tag": "PER",
+   "score": 0.9815,
+   "kb_korean": "김기종"
+  }
+ ],
+ "SJW-A03030190-00300": [],
+ "SJW-A06090160-01000": [
+  {
+   "hanja": "曇華",
+   "tag": "PER",
+   "score": 0.9981,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A01100130-00600": [],
+ "SJW-A09020120-00800": [
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.6967,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A05120280-00300": [],
+ "SJW-A19060100-00700": [
+  {
+   "hanja": "沈大孚",
+   "tag": "PER",
+   "score": 0.9988,
+   "kb_korean": "심대부"
+  }
+ ],
+ "SJW-A01050140-00200": [
+  {
+   "hanja": "李顯英",
+   "tag": "PER",
+   "score": 0.9953,
+   "kb_korean": "이현영"
+  },
+  {
+   "hanja": "權泰一",
+   "tag": "PER",
+   "score": 0.9928,
+   "kb_korean": "권태일"
+  },
+  {
+   "hanja": "延興府院君",
+   "tag": "PER",
+   "score": 0.991,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A04110020-00900": [
+  {
+   "hanja": "趙濈",
+   "tag": "PER",
+   "score": 0.9209,
+   "kb_korean": "조즙"
+  }
+ ],
+ "SJW-A26040100-00300": [
+  {
+   "hanja": "漢豐君",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崔應一",
+   "tag": "PER",
+   "score": 0.9987,
+   "kb_korean": "최응일"
+  },
+  {
+   "hanja": "金霱",
+   "tag": "PER",
+   "score": 0.9953,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09060260-01000": [
+  {
+   "hanja": "信川",
+   "tag": "LOC",
+   "score": 0.9863,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴尙俊",
+   "tag": "PER",
+   "score": 0.991,
+   "kb_korean": "박상준"
+  }
+ ],
+ "SJW-A05110180-00300": [],
+ "SJW-A05060260-00700": [],
+ "SJW-A18110220-00800": [
+  {
+   "hanja": "兪㯙",
+   "tag": "PER",
+   "score": 0.8101,
+   "kb_korean": "유철"
+  }
+ ],
+ "SJW-A12070200-00400": [
+  {
+   "hanja": "吳允謙",
+   "tag": "PER",
+   "score": 0.9851,
+   "kb_korean": "오윤겸"
+  }
+ ],
+ "SJW-A05010260-00500": [
+  {
+   "hanja": "山",
+   "tag": "LOC",
+   "score": 0.5509,
+   "kb_korean": null
+  },
+  {
+   "hanja": "陽川",
+   "tag": "LOC",
+   "score": 0.9922,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A08090230-00300": [
+  {
+   "hanja": "忠淸道",
+   "tag": "LOC",
+   "score": 0.9973,
+   "kb_korean": null
+  },
+  {
+   "hanja": "林川",
+   "tag": "LOC",
+   "score": 0.9935,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金光燧",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22050150-00300": [
+  {
+   "hanja": "申進益",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A01120200-00100": [
+  {
+   "hanja": "昌慶宮",
+   "tag": "LOC",
+   "score": 0.994,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A04090260-00800": [
+  {
+   "hanja": "李植",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "이식"
+  },
+  {
+   "hanja": "金尙",
+   "tag": "PER",
+   "score": 0.809,
+   "kb_korean": "김상"
+  }
+ ],
+ "SJW-A03110100-00200": [
+  {
+   "hanja": "平昌",
+   "tag": "LOC",
+   "score": 0.985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李蕆",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "이천"
+  },
+  {
+   "hanja": "黃州",
+   "tag": "LOC",
+   "score": 0.9948,
+   "kb_korean": null
+  },
+  {
+   "hanja": "南銑",
+   "tag": "PER",
+   "score": 0.9953,
+   "kb_korean": "남선"
+  }
+ ],
+ "SJW-A13020020-01400": [],
+ "SJW-A12110090-00500": [
+  {
+   "hanja": "吳允謙",
+   "tag": "PER",
+   "score": 0.9922,
+   "kb_korean": "오윤겸"
+  }
+ ],
+ "SJW-A19110110-02800": [
+  {
+   "hanja": "全州",
+   "tag": "LOC",
+   "score": 0.9929,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳具福",
+   "tag": "PER",
+   "score": 0.9974,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26090240-02400": [],
+ "SJW-A17120250-02800": [],
+ "SJW-A26100270-00200": [],
+ "SJW-A27030270-00500": [
+  {
+   "hanja": "李天基",
+   "tag": "PER",
+   "score": 0.9905,
+   "kb_korean": "이천기"
+  },
+  {
+   "hanja": "洪命夏",
+   "tag": "PER",
+   "score": 0.9908,
+   "kb_korean": "홍명하"
+  }
+ ],
+ "SJW-A22030120-00700": [
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.982,
+   "kb_korean": "이명"
+  }
+ ],
+ "SJW-A09050180-00800": [
+  {
+   "hanja": "全羅",
+   "tag": "LOC",
+   "score": 0.967,
+   "kb_korean": null
+  },
+  {
+   "hanja": "長興",
+   "tag": "LOC",
+   "score": 0.9828,
+   "kb_korean": null
+  },
+  {
+   "hanja": "興陽",
+   "tag": "LOC",
+   "score": 0.9859,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.5425,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A08120020-00700": [
+  {
+   "hanja": "金瑬",
+   "tag": "PER",
+   "score": 0.9931,
+   "kb_korean": "김류"
+  },
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.8425,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A25020050-00400": [
+  {
+   "hanja": "鄭昌胄",
+   "tag": "PER",
+   "score": 0.9988,
+   "kb_korean": "정창주"
+  },
+  {
+   "hanja": "平壤",
+   "tag": "LOC",
+   "score": 0.9596,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18060090-00500": [
+  {
+   "hanja": "申濩",
+   "tag": "PER",
+   "score": 0.9763,
+   "kb_korean": null
+  },
+  {
+   "hanja": "乙良",
+   "tag": "PER",
+   "score": 0.9497,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A10040010-00300": [
+  {
+   "hanja": "明德",
+   "tag": "PER",
+   "score": 0.9666,
+   "kb_korean": null
+  },
+  {
+   "hanja": "敬德",
+   "tag": "PER",
+   "score": 0.9551,
+   "kb_korean": null
+  },
+  {
+   "hanja": "明獻",
+   "tag": "PER",
+   "score": 0.9671,
+   "kb_korean": null
+  },
+  {
+   "hanja": "欽獻",
+   "tag": "PER",
+   "score": 0.964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "仁獻",
+   "tag": "PER",
+   "score": 0.9473,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22030240-00800": [
+  {
+   "hanja": "李一元",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "이일원"
+  },
+  {
+   "hanja": "金應鉉",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "김응현"
+  },
+  {
+   "hanja": "金淵",
+   "tag": "PER",
+   "score": 0.9947,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金棍",
+   "tag": "PER",
+   "score": 0.9891,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金楫",
+   "tag": "PER",
+   "score": 0.9938,
+   "kb_korean": null
+  },
+  {
+   "hanja": "沈碩槃",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": null
+  },
+  {
+   "hanja": "權斗亨",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": null
+  },
+  {
+   "hanja": "蔡一亨",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安光立",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": "안광립"
+  }
+ ],
+ "SJW-A21070200-00900": [
+  {
+   "hanja": "密陽",
+   "tag": "LOC",
+   "score": 0.9867,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李楷",
+   "tag": "PER",
+   "score": 0.9898,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22020110-00700": [],
+ "SJW-A12090260-00200": [
+  {
+   "hanja": "趙翼",
+   "tag": "PER",
+   "score": 0.9941,
+   "kb_korean": "조익"
+  },
+  {
+   "hanja": "南以雄",
+   "tag": "PER",
+   "score": 0.9932,
+   "kb_korean": "남이웅"
+  },
+  {
+   "hanja": "韓必遠",
+   "tag": "PER",
+   "score": 0.9944,
+   "kb_korean": "한필원"
+  },
+  {
+   "hanja": "姜大遂",
+   "tag": "PER",
+   "score": 0.9942,
+   "kb_korean": "강대수"
+  },
+  {
+   "hanja": "金光宇",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "김광우"
+  },
+  {
+   "hanja": "鄭雷卿",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "정뇌경"
+  },
+  {
+   "hanja": "南老星",
+   "tag": "PER",
+   "score": 0.9928,
+   "kb_korean": "남노성"
+  },
+  {
+   "hanja": "兪榥",
+   "tag": "PER",
+   "score": 0.9894,
+   "kb_korean": "유황"
+  },
+  {
+   "hanja": "周南",
+   "tag": "LOC",
+   "score": 0.6494,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26020020-00300": [
+  {
+   "hanja": "碧潼",
+   "tag": "LOC",
+   "score": 0.9933,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴挺生",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "德川",
+   "tag": "LOC",
+   "score": 0.9966,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安鈸",
+   "tag": "PER",
+   "score": 0.9941,
+   "kb_korean": "안발"
+  },
+  {
+   "hanja": "寧遠",
+   "tag": "LOC",
+   "score": 0.9931,
+   "kb_korean": null
+  },
+  {
+   "hanja": "許恪",
+   "tag": "PER",
+   "score": 0.9954,
+   "kb_korean": "허각"
+  },
+  {
+   "hanja": "江陰",
+   "tag": "LOC",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "禹敏錫",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": null
+  },
+  {
+   "hanja": "居昌",
+   "tag": "LOC",
+   "score": 0.9946,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴而㫥",
+   "tag": "PER",
+   "score": 0.9936,
+   "kb_korean": "박이명"
+  },
+  {
+   "hanja": "軍威",
+   "tag": "LOC",
+   "score": 0.9946,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金克譓",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "星山",
+   "tag": "LOC",
+   "score": 0.9967,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪重普",
+   "tag": "PER",
+   "score": 0.9981,
+   "kb_korean": "홍중보"
+  },
+  {
+   "hanja": "庇仁",
+   "tag": "LOC",
+   "score": 0.9961,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴而立",
+   "tag": "PER",
+   "score": 0.9932,
+   "kb_korean": "박이립"
+  }
+ ],
+ "SJW-A16090280-00300": [],
+ "SJW-A16100120-00600": [],
+ "SJW-A06010090-00400": [
+  {
+   "hanja": "裴",
+   "tag": "PER",
+   "score": 0.6264,
+   "kb_korean": null
+  },
+  {
+   "hanja": "辛大容",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崔彦恂",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09100020-00200": [
+  {
+   "hanja": "李貴",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "이귀"
+  },
+  {
+   "hanja": "金自點",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "김자점"
+  },
+  {
+   "hanja": "尹知敬",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "윤지경"
+  },
+  {
+   "hanja": "李景曾",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "이경증"
+  },
+  {
+   "hanja": "姜大遂",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "강대수"
+  },
+  {
+   "hanja": "安時賢",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "안시현"
+  },
+  {
+   "hanja": "嚴鼎耉",
+   "tag": "PER",
+   "score": 0.9969,
+   "kb_korean": "엄정구"
+  },
+  {
+   "hanja": "沈之漢",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "심지한"
+  },
+  {
+   "hanja": "周",
+   "tag": "LOC",
+   "score": 0.8355,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洛",
+   "tag": "LOC",
+   "score": 0.6881,
+   "kb_korean": "하락"
+  }
+ ],
+ "SJW-A18040110-00300": [
+  {
+   "hanja": "泰安",
+   "tag": "LOC",
+   "score": 0.9886,
+   "kb_korean": null
+  },
+  {
+   "hanja": "趙廷虎",
+   "tag": "PER",
+   "score": 0.9727,
+   "kb_korean": "조정호"
+  },
+  {
+   "hanja": "沈之溟",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "심지명"
+  }
+ ],
+ "SJW-A23080020-00300": [],
+ "SJW-A17030280-00200": [],
+ "SJW-A06090040-00400": [
+  {
+   "hanja": "鄭崧",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A23120270-00500": [],
+ "SJW-A08050200-00600": [],
+ "SJW-A20030210-00800": [
+  {
+   "hanja": "金協",
+   "tag": "PER",
+   "score": 0.9926,
+   "kb_korean": "김협"
+  }
+ ],
+ "SJW-A23040150-00400": [
+  {
+   "hanja": "藤倭",
+   "tag": "PER",
+   "score": 0.9618,
+   "kb_korean": null
+  },
+  {
+   "hanja": "淸國",
+   "tag": "LOC",
+   "score": 0.9839,
+   "kb_korean": null
+  },
+  {
+   "hanja": "倭",
+   "tag": "LOC",
+   "score": 0.9721,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22090100-00300": [
+  {
+   "hanja": "李英達",
+   "tag": "PER",
+   "score": 0.9877,
+   "kb_korean": "이영달"
+  }
+ ],
+ "SJW-A07010050-01000": [
+  {
+   "hanja": "開城",
+   "tag": "LOC",
+   "score": 0.9601,
+   "kb_korean": null
+  },
+  {
+   "hanja": "唐",
+   "tag": "LOC",
+   "score": 0.6492,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03020060-02200": [
+  {
+   "hanja": "金長生",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": "김장생"
+  },
+  {
+   "hanja": "李景稷",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "이경직"
+  },
+  {
+   "hanja": "鄭廣敬",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": "정광경"
+  },
+  {
+   "hanja": "李植",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "이식"
+  },
+  {
+   "hanja": "李楘",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": "이목"
+  }
+ ],
+ "SJW-A13070150-00200": [
+  {
+   "hanja": "衛",
+   "tag": "PER",
+   "score": 0.4158,
+   "kb_korean": "안위"
+  },
+  {
+   "hanja": "洪瑞鳳",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": "홍서봉"
+  },
+  {
+   "hanja": "韓汝稷[韓汝溭]",
+   "tag": "PER",
+   "score": 0.9943,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪霶",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "홍방"
+  },
+  {
+   "hanja": "趙緯韓",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "조위한"
+  },
+  {
+   "hanja": "洪命一",
+   "tag": "PER",
+   "score": 0.9951,
+   "kb_korean": "홍명일"
+  },
+  {
+   "hanja": "柳道三",
+   "tag": "PER",
+   "score": 0.9921,
+   "kb_korean": "유도삼"
+  },
+  {
+   "hanja": "南老星",
+   "tag": "PER",
+   "score": 0.9915,
+   "kb_korean": "남노성"
+  },
+  {
+   "hanja": "梁曼容",
+   "tag": "PER",
+   "score": 0.9899,
+   "kb_korean": "양만용"
+  }
+ ],
+ "SJW-A17070210-00800": [
+  {
+   "hanja": "衿川",
+   "tag": "LOC",
+   "score": 0.9884,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴東元",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "義昌君",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26060290-00900": [],
+ "SJW-A09080090-00600": [
+  {
+   "hanja": "元海一",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "원해일"
+  },
+  {
+   "hanja": "梁時獻",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A12070030-02000": [
+  {
+   "hanja": "尹爓",
+   "tag": "PER",
+   "score": 0.9836,
+   "kb_korean": "윤염"
+  }
+ ],
+ "SJW-A21110230-00300": [
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.9925,
+   "kb_korean": "이명"
+  }
+ ],
+ "SJW-A08100120-03800": [
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9871,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安州",
+   "tag": "LOC",
+   "score": 0.9915,
+   "kb_korean": null
+  },
+  {
+   "hanja": "唐",
+   "tag": "LOC",
+   "score": 0.6863,
+   "kb_korean": null
+  },
+  {
+   "hanja": "甑山",
+   "tag": "LOC",
+   "score": 0.9957,
+   "kb_korean": null
+  },
+  {
+   "hanja": "椵島",
+   "tag": "LOC",
+   "score": 0.9922,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鹽",
+   "tag": "LOC",
+   "score": 0.5812,
+   "kb_korean": null
+  },
+  {
+   "hanja": "漢人",
+   "tag": "LOC",
+   "score": 0.9174,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A25100040-01800": [
+  {
+   "hanja": "金守玄",
+   "tag": "PER",
+   "score": 0.9989,
+   "kb_korean": "김수현"
+  },
+  {
+   "hanja": "義州",
+   "tag": "LOC",
+   "score": 0.9831,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A16080050-01500": [
+  {
+   "hanja": "朴守文",
+   "tag": "PER",
+   "score": 0.9879,
+   "kb_korean": "박수문"
+  }
+ ],
+ "SJW-A09070290-00200": [
+  {
+   "hanja": "鄭百昌",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "정백창"
+  },
+  {
+   "hanja": "張維",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "장유"
+  },
+  {
+   "hanja": "鄭光績",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "정광적"
+  },
+  {
+   "hanja": "韓必遠",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "한필원"
+  },
+  {
+   "hanja": "金世濂",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": "김세렴"
+  },
+  {
+   "hanja": "李坰",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": "이경"
+  },
+  {
+   "hanja": "李景曾",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "이경증"
+  },
+  {
+   "hanja": "趙公淑",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": "조공숙"
+  },
+  {
+   "hanja": "趙贇",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "조빈"
+  },
+  {
+   "hanja": "李元鎭",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "이원진"
+  },
+  {
+   "hanja": "李時楳",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李敬輿",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "이경여"
+  },
+  {
+   "hanja": "宋象仁",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": "송상인"
+  },
+  {
+   "hanja": "權淰",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": "권심"
+  },
+  {
+   "hanja": "尹鳴殷",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "윤명은"
+  },
+  {
+   "hanja": "趙絅",
+   "tag": "PER",
+   "score": 0.9946,
+   "kb_korean": "조경"
+  },
+  {
+   "hanja": "趙珩",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": "조형"
+  },
+  {
+   "hanja": "姜大遂",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": "강대수"
+  },
+  {
+   "hanja": "金槃",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "김반"
+  },
+  {
+   "hanja": "崔惠吉",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "최혜길"
+  },
+  {
+   "hanja": "李彦英",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "이언영"
+  },
+  {
+   "hanja": "淸州",
+   "tag": "LOC",
+   "score": 0.9887,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪霶",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": "홍방"
+  }
+ ],
+ "SJW-A17080250-01000": [
+  {
+   "hanja": "李景曾",
+   "tag": "PER",
+   "score": 0.997,
+   "kb_korean": "이경증"
+  },
+  {
+   "hanja": "韓亨吉",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "한형길"
+  }
+ ],
+ "SJW-A22060120-00400": [
+  {
+   "hanja": "黃海",
+   "tag": "LOC",
+   "score": 0.9841,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金廷翼",
+   "tag": "PER",
+   "score": 0.9971,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18040010-01500": [
+  {
+   "hanja": "金始蕃",
+   "tag": "PER",
+   "score": 0.9988,
+   "kb_korean": "김시번"
+  },
+  {
+   "hanja": "瀋",
+   "tag": "LOC",
+   "score": 0.9299,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A07020050-00500": [
+  {
+   "hanja": "克明",
+   "tag": "PER",
+   "score": 0.9916,
+   "kb_korean": null
+  },
+  {
+   "hanja": "克誠",
+   "tag": "PER",
+   "score": 0.971,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09050010-00500": [
+  {
+   "hanja": "崔有海",
+   "tag": "PER",
+   "score": 0.9852,
+   "kb_korean": "최유해"
+  },
+  {
+   "hanja": "李行遠",
+   "tag": "PER",
+   "score": 0.9735,
+   "kb_korean": "이행원"
+  }
+ ],
+ "SJW-A09010180-00700": [
+  {
+   "hanja": "崔有海",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "최유해"
+  },
+  {
+   "hanja": "許",
+   "tag": "PER",
+   "score": 0.9693,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴",
+   "tag": "PER",
+   "score": 0.9725,
+   "kb_korean": null
+  },
+  {
+   "hanja": "成俊耉",
+   "tag": "PER",
+   "score": 0.9857,
+   "kb_korean": "성준구"
+  }
+ ],
+ "SJW-A09120030-01100": [
+  {
+   "hanja": "金世濂",
+   "tag": "PER",
+   "score": 0.9544,
+   "kb_korean": "김세렴"
+  },
+  {
+   "hanja": "李貴",
+   "tag": "PER",
+   "score": 0.9654,
+   "kb_korean": "이귀"
+  },
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.6898,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A05080190-00500": [],
+ "SJW-A09080170-00300": [
+  {
+   "hanja": "柳汝恪",
+   "tag": "PER",
+   "score": 0.9895,
+   "kb_korean": "유여각"
+  }
+ ],
+ "SJW-A05100180-00300": [
+  {
+   "hanja": "崔晛",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": "최현"
+  }
+ ],
+ "SJW-A05070030-00600": [
+  {
+   "hanja": "張晩",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": "장만"
+  }
+ ],
+ "SJW-A07080270-00400": [
+  {
+   "hanja": "慶尙",
+   "tag": "LOC",
+   "score": 0.9785,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李景奭",
+   "tag": "PER",
+   "score": 0.9886,
+   "kb_korean": "이경석"
+  }
+ ],
+ "SJW-A21030040-00400": [
+  {
+   "hanja": "邊得中",
+   "tag": "PER",
+   "score": 0.999,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.9884,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A10010190-00600": [
+  {
+   "hanja": "濟州",
+   "tag": "LOC",
+   "score": 0.9796,
+   "kb_korean": null
+  },
+  {
+   "hanja": "秋子島",
+   "tag": "LOC",
+   "score": 0.9878,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A12100070-00200": [
+  {
+   "hanja": "朴明榑",
+   "tag": "PER",
+   "score": 0.9685,
+   "kb_korean": "박명부"
+  },
+  {
+   "hanja": "趙翼",
+   "tag": "PER",
+   "score": 0.9568,
+   "kb_korean": "조익"
+  }
+ ],
+ "SJW-A22040190-00500": [],
+ "SJW-A04040200-01000": [
+  {
+   "hanja": "李弘胄",
+   "tag": "PER",
+   "score": 0.9725,
+   "kb_korean": "이홍주"
+  },
+  {
+   "hanja": "康翎",
+   "tag": "LOC",
+   "score": 0.982,
+   "kb_korean": null
+  },
+  {
+   "hanja": "蔡夢翼",
+   "tag": "PER",
+   "score": 0.9938,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李顯英",
+   "tag": "PER",
+   "score": 0.9915,
+   "kb_korean": "이현영"
+  },
+  {
+   "hanja": "李楘",
+   "tag": "PER",
+   "score": 0.9918,
+   "kb_korean": "이목"
+  }
+ ],
+ "SJW-A05030060-00500": [
+  {
+   "hanja": "金始生",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": null
+  },
+  {
+   "hanja": "姜絪",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "강인"
+  }
+ ],
+ "SJW-A21090200-00400": [
+  {
+   "hanja": "今伊",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": null
+  },
+  {
+   "hanja": "明",
+   "tag": "PER",
+   "score": 0.7993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "貞伊",
+   "tag": "PER",
+   "score": 0.9954,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A21060030-00400": [
+  {
+   "hanja": "沈悅",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "이명"
+  },
+  {
+   "hanja": "李楘",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": "이목"
+  }
+ ],
+ "SJW-A07120140-00400": [
+  {
+   "hanja": "趙翼",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": "조익"
+  },
+  {
+   "hanja": "金尙安",
+   "tag": "PER",
+   "score": 0.9991,
+   "kb_korean": "김상안"
+  },
+  {
+   "hanja": "淳昌",
+   "tag": "LOC",
+   "score": 0.991,
+   "kb_korean": null
+  },
+  {
+   "hanja": "尙安",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "이상안"
+  }
+ ],
+ "SJW-A17080260-02000": [
+  {
+   "hanja": "金世濂",
+   "tag": "PER",
+   "score": 0.9781,
+   "kb_korean": "김세렴"
+  },
+  {
+   "hanja": "李景義",
+   "tag": "PER",
+   "score": 0.9909,
+   "kb_korean": "이경의"
+  }
+ ],
+ "SJW-A06010250-00600": [
+  {
+   "hanja": "李民宬",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "이민성"
+  },
+  {
+   "hanja": "具山斗",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "구산두"
+  },
+  {
+   "hanja": "忠州",
+   "tag": "LOC",
+   "score": 0.9938,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A08080230-00700": [
+  {
+   "hanja": "權鑊",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "권확"
+  },
+  {
+   "hanja": "劉興治",
+   "tag": "PER",
+   "score": 0.9972,
+   "kb_korean": null
+  },
+  {
+   "hanja": "興治",
+   "tag": "PER",
+   "score": 0.9923,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A08080110-01600": [
+  {
+   "hanja": "尹墀",
+   "tag": "PER",
+   "score": 0.9864,
+   "kb_korean": "윤지"
+  },
+  {
+   "hanja": "權得仁",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": null
+  },
+  {
+   "hanja": "關王廟",
+   "tag": "PER",
+   "score": 0.758,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19010230-00600": [
+  {
+   "hanja": "張禮忠",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "장예충"
+  },
+  {
+   "hanja": "林慶業",
+   "tag": "PER",
+   "score": 0.9951,
+   "kb_korean": "임경업"
+  }
+ ],
+ "SJW-A25020240-01700": [
+  {
+   "hanja": "姜栢年",
+   "tag": "PER",
+   "score": 0.9776,
+   "kb_korean": "강백년"
+  },
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9876,
+   "kb_korean": "김남중"
+  },
+  {
+   "hanja": "吳挺緯",
+   "tag": "PER",
+   "score": 0.9853,
+   "kb_korean": "오정위"
+  },
+  {
+   "hanja": "李慶徽",
+   "tag": "PER",
+   "score": 0.9835,
+   "kb_korean": "이경휘"
+  },
+  {
+   "hanja": "南老星",
+   "tag": "PER",
+   "score": 0.9894,
+   "kb_korean": "남노성"
+  },
+  {
+   "hanja": "申恦",
+   "tag": "PER",
+   "score": 0.9853,
+   "kb_korean": "신상"
+  },
+  {
+   "hanja": "權坽",
+   "tag": "PER",
+   "score": 0.9809,
+   "kb_korean": "권령"
+  }
+ ],
+ "SJW-A12120250-01500": [
+  {
+   "hanja": "李景仁",
+   "tag": "PER",
+   "score": 0.9868,
+   "kb_korean": "이경인"
+  },
+  {
+   "hanja": "永寧殿",
+   "tag": "LOC",
+   "score": 0.9797,
+   "kb_korean": null
+  },
+  {
+   "hanja": "宗廟",
+   "tag": "LOC",
+   "score": 0.8036,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崇恩殿",
+   "tag": "LOC",
+   "score": 0.9871,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05100230-02500": [],
+ "SJW-A06020210-01900": [
+  {
+   "hanja": "趙希孟",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": "조희맹"
+  },
+  {
+   "hanja": "希孟",
+   "tag": "PER",
+   "score": 0.9938,
+   "kb_korean": "조희맹"
+  }
+ ],
+ "SJW-A12120280-00700": [
+  {
+   "hanja": "徐景雨",
+   "tag": "PER",
+   "score": 0.9929,
+   "kb_korean": "서경우"
+  },
+  {
+   "hanja": "胡",
+   "tag": "LOC",
+   "score": 0.9337,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A25030070-00400": [
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9954,
+   "kb_korean": "김남중"
+  },
+  {
+   "hanja": "申恦",
+   "tag": "PER",
+   "score": 0.9803,
+   "kb_korean": "신상"
+  },
+  {
+   "hanja": "李慶徽",
+   "tag": "PER",
+   "score": 0.9889,
+   "kb_korean": "이경휘"
+  },
+  {
+   "hanja": "梁曼容",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "양만용"
+  },
+  {
+   "hanja": "全南道",
+   "tag": "LOC",
+   "score": 0.9968,
+   "kb_korean": null
+  },
+  {
+   "hanja": "錦城",
+   "tag": "LOC",
+   "score": 0.9934,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09080200-01100": [
+  {
+   "hanja": "江華",
+   "tag": "LOC",
+   "score": 0.9924,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A16060290-00400": [
+  {
+   "hanja": "淸人",
+   "tag": "LOC",
+   "score": 0.9804,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26050200-00300": [
+  {
+   "hanja": "鄭維城",
+   "tag": "PER",
+   "score": 0.9923,
+   "kb_korean": "정유성"
+  },
+  {
+   "hanja": "韓興一",
+   "tag": "PER",
+   "score": 0.9944,
+   "kb_korean": "한흥일"
+  }
+ ],
+ "SJW-A27020120-01100": [
+  {
+   "hanja": "沈詻",
+   "tag": "PER",
+   "score": 0.9943,
+   "kb_korean": "심액"
+  },
+  {
+   "hanja": "韓興一",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": "한흥일"
+  }
+ ],
+ "SJW-A23080240-00600": [
+  {
+   "hanja": "奇震興",
+   "tag": "PER",
+   "score": 0.9969,
+   "kb_korean": "기진흥"
+  }
+ ],
+ "SJW-A17030130-01100": [],
+ "SJW-A19030030-00500": [],
+ "SJW-A05030060-00700": [
+  {
+   "hanja": "李穳",
+   "tag": "PER",
+   "score": 0.9969,
+   "kb_korean": null
+  },
+  {
+   "hanja": "南海",
+   "tag": "LOC",
+   "score": 0.974,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安衛",
+   "tag": "PER",
+   "score": 0.9228,
+   "kb_korean": "안위"
+  },
+  {
+   "hanja": "金起宗",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "김기종"
+  }
+ ],
+ "SJW-A16050250-01500": [
+  {
+   "hanja": "朴啓榮",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "박계영"
+  },
+  {
+   "hanja": "申翊全",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": "신익전"
+  },
+  {
+   "hanja": "權濤",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": "권도"
+  },
+  {
+   "hanja": "趙壽益",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": "조수익"
+  },
+  {
+   "hanja": "李景奭",
+   "tag": "PER",
+   "score": 0.9971,
+   "kb_korean": "이경석"
+  }
+ ],
+ "SJW-A04090220-01300": [
+  {
+   "hanja": "金尙",
+   "tag": "PER",
+   "score": 0.9926,
+   "kb_korean": "김상"
+  },
+  {
+   "hanja": "興慶園",
+   "tag": "LOC",
+   "score": 0.9912,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金浦",
+   "tag": "LOC",
+   "score": 0.9966,
+   "kb_korean": null
+  },
+  {
+   "hanja": "南別宮",
+   "tag": "LOC",
+   "score": 0.7927,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18011180-00500": [
+  {
+   "hanja": "李省身",
+   "tag": "PER",
+   "score": 0.9773,
+   "kb_korean": "이성신"
+  },
+  {
+   "hanja": "連化伊",
+   "tag": "PER",
+   "score": 0.997,
+   "kb_korean": null
+  },
+  {
+   "hanja": "通化門",
+   "tag": "LOC",
+   "score": 0.9948,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴英男",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03050100-01100": [
+  {
+   "hanja": "毛都督",
+   "tag": "PER",
+   "score": 0.9902,
+   "kb_korean": null
+  },
+  {
+   "hanja": "韓汝溭",
+   "tag": "PER",
+   "score": 0.9969,
+   "kb_korean": "한여직"
+  }
+ ],
+ "SJW-A16040270-00500": [
+  {
+   "hanja": "金光煜",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "김광욱"
+  },
+  {
+   "hanja": "洪世平",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金虎門",
+   "tag": "LOC",
+   "score": 0.9812,
+   "kb_korean": null
+  },
+  {
+   "hanja": "元夢祥",
+   "tag": "PER",
+   "score": 0.9981,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A01040190-00700": [
+  {
+   "hanja": "權盡己",
+   "tag": "PER",
+   "score": 0.9877,
+   "kb_korean": "권진기"
+  },
+  {
+   "hanja": "尹民獻",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳永漢",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18011160-00700": [
+  {
+   "hanja": "李省身",
+   "tag": "PER",
+   "score": 0.9834,
+   "kb_korean": "이성신"
+  },
+  {
+   "hanja": "南老星",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": "남노성"
+  },
+  {
+   "hanja": "江原道",
+   "tag": "LOC",
+   "score": 0.9969,
+   "kb_korean": null
+  },
+  {
+   "hanja": "原州",
+   "tag": "LOC",
+   "score": 0.9978,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李天基",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": "이천기"
+  },
+  {
+   "hanja": "忠淸道",
+   "tag": "LOC",
+   "score": 0.9979,
+   "kb_korean": null
+  },
+  {
+   "hanja": "淸州",
+   "tag": "LOC",
+   "score": 0.9975,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19040080-00300": [
+  {
+   "hanja": "尹弘任",
+   "tag": "PER",
+   "score": 0.9959,
+   "kb_korean": null
+  },
+  {
+   "hanja": "南應琛",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.977,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05110030-00400": [
+  {
+   "hanja": "安景深",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "안경심"
+  },
+  {
+   "hanja": "成俊耉",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "성준구"
+  },
+  {
+   "hanja": "張魁",
+   "tag": "PER",
+   "score": 0.9781,
+   "kb_korean": null
+  },
+  {
+   "hanja": "毛督",
+   "tag": "PER",
+   "score": 0.9569,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9722,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05050260-01000": [
+  {
+   "hanja": "朴慶龍",
+   "tag": "PER",
+   "score": 0.9974,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A16090030-01700": [
+  {
+   "hanja": "李俔",
+   "tag": "PER",
+   "score": 0.9819,
+   "kb_korean": "이현"
+  },
+  {
+   "hanja": "高山縣",
+   "tag": "LOC",
+   "score": 0.9684,
+   "kb_korean": null
+  },
+  {
+   "hanja": "白汝奉",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李鳳進",
+   "tag": "PER",
+   "score": 0.9971,
+   "kb_korean": null
+  },
+  {
+   "hanja": "全羅",
+   "tag": "LOC",
+   "score": 0.987,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26040180-01400": [
+  {
+   "hanja": "權坽",
+   "tag": "PER",
+   "score": 0.9914,
+   "kb_korean": "권령"
+  },
+  {
+   "hanja": "郭之欽",
+   "tag": "PER",
+   "score": 0.9895,
+   "kb_korean": "곽지흠"
+  },
+  {
+   "hanja": "金應祖",
+   "tag": "PER",
+   "score": 0.9972,
+   "kb_korean": "김응조"
+  },
+  {
+   "hanja": "慶尙道",
+   "tag": "LOC",
+   "score": 0.9979,
+   "kb_korean": null
+  },
+  {
+   "hanja": "榮川",
+   "tag": "LOC",
+   "score": 0.9976,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18080230-00800": [
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.9868,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17080110-01300": [
+  {
+   "hanja": "金世濂",
+   "tag": "PER",
+   "score": 0.9781,
+   "kb_korean": "김세렴"
+  },
+  {
+   "hanja": "申埈",
+   "tag": "PER",
+   "score": 0.9834,
+   "kb_korean": "신준"
+  }
+ ],
+ "SJW-A05120110-00400": [
+  {
+   "hanja": "興慶園",
+   "tag": "LOC",
+   "score": 0.9929,
+   "kb_korean": null
+  },
+  {
+   "hanja": "漢",
+   "tag": "LOC",
+   "score": 0.9582,
+   "kb_korean": "김한"
+  },
+  {
+   "hanja": "悼皇",
+   "tag": "PER",
+   "score": 0.8653,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03030200-00300": [
+  {
+   "hanja": "徐景雨",
+   "tag": "PER",
+   "score": 0.9986,
+   "kb_korean": "서경우"
+  },
+  {
+   "hanja": "忠淸道",
+   "tag": "LOC",
+   "score": 0.9994,
+   "kb_korean": null
+  },
+  {
+   "hanja": "公州",
+   "tag": "LOC",
+   "score": 0.9989,
+   "kb_korean": null
+  },
+  {
+   "hanja": "黃致正",
+   "tag": "PER",
+   "score": 0.9989,
+   "kb_korean": null
+  },
+  {
+   "hanja": "興化門",
+   "tag": "LOC",
+   "score": 0.9978,
+   "kb_korean": null
+  },
+  {
+   "hanja": "成敬身",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A07050010-01400": [
+  {
+   "hanja": "洪命耉",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "홍명구"
+  },
+  {
+   "hanja": "全羅道",
+   "tag": "LOC",
+   "score": 0.9938,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A21030250-00400": [
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.9936,
+   "kb_korean": "이명"
+  },
+  {
+   "hanja": "李景憲",
+   "tag": "PER",
+   "score": 0.9947,
+   "kb_korean": "이경헌"
+  }
+ ],
+ "SJW-A12120170-00800": [
+  {
+   "hanja": "崔葕",
+   "tag": "PER",
+   "score": 0.9704,
+   "kb_korean": "최연"
+  },
+  {
+   "hanja": "昇平府院君",
+   "tag": "PER",
+   "score": 0.9941,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金瑬",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": "김류"
+  }
+ ],
+ "SJW-A05050180-00600": [
+  {
+   "hanja": "吳䎘",
+   "tag": "PER",
+   "score": 0.9843,
+   "kb_korean": "오숙"
+  },
+  {
+   "hanja": "全羅道",
+   "tag": "LOC",
+   "score": 0.9965,
+   "kb_korean": null
+  },
+  {
+   "hanja": "潭陽",
+   "tag": "LOC",
+   "score": 0.9954,
+   "kb_korean": null
+  },
+  {
+   "hanja": "扶安",
+   "tag": "LOC",
+   "score": 0.9956,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19100240-02100": [
+  {
+   "hanja": "鄭譯",
+   "tag": "PER",
+   "score": 0.992,
+   "kb_korean": null
+  },
+  {
+   "hanja": "麟坪大君",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09111240-00400": [
+  {
+   "hanja": "李澥",
+   "tag": "PER",
+   "score": 0.9953,
+   "kb_korean": "이해"
+  },
+  {
+   "hanja": "李浚",
+   "tag": "PER",
+   "score": 0.995,
+   "kb_korean": "이준"
+  },
+  {
+   "hanja": "李潗",
+   "tag": "PER",
+   "score": 0.994,
+   "kb_korean": "이집"
+  },
+  {
+   "hanja": "李義吉",
+   "tag": "PER",
+   "score": 0.9966,
+   "kb_korean": "이의길"
+  },
+  {
+   "hanja": "李淹",
+   "tag": "PER",
+   "score": 0.9913,
+   "kb_korean": "이엄"
+  },
+  {
+   "hanja": "李濂",
+   "tag": "PER",
+   "score": 0.9925,
+   "kb_korean": "이렴"
+  },
+  {
+   "hanja": "李漸",
+   "tag": "PER",
+   "score": 0.9937,
+   "kb_korean": "이점"
+  },
+  {
+   "hanja": "李涵",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "이함"
+  },
+  {
+   "hanja": "李貴",
+   "tag": "PER",
+   "score": 0.9839,
+   "kb_korean": "이귀"
+  },
+  {
+   "hanja": "金在",
+   "tag": "PER",
+   "score": 0.7576,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李",
+   "tag": "PER",
+   "score": 0.6859,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金",
+   "tag": "PER",
+   "score": 0.7275,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19080130-00200": [
+  {
+   "hanja": "許積",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": "허적"
+  }
+ ],
+ "SJW-A21090210-00300": [
+  {
+   "hanja": "柳之蔓",
+   "tag": "PER",
+   "score": 0.9986,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A27040200-00700": [
+  {
+   "hanja": "申翊全",
+   "tag": "PER",
+   "score": 0.9924,
+   "kb_korean": "신익전"
+  },
+  {
+   "hanja": "鄭知和",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "정지화"
+  }
+ ],
+ "SJW-A22040040-00600": [
+  {
+   "hanja": "權斗昌",
+   "tag": "PER",
+   "score": 0.9988,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A25030110-00900": [
+  {
+   "hanja": "韓必遠",
+   "tag": "PER",
+   "score": 0.991,
+   "kb_korean": "한필원"
+  },
+  {
+   "hanja": "南應琛",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": null
+  },
+  {
+   "hanja": "北京",
+   "tag": "LOC",
+   "score": 0.9206,
+   "kb_korean": null
+  },
+  {
+   "hanja": "申可貴",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": "신가귀"
+  }
+ ],
+ "SJW-A23030100-00800": [
+  {
+   "hanja": "京畿",
+   "tag": "LOC",
+   "score": 0.9452,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19120100-00300": [
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.9949,
+   "kb_korean": "이명"
+  },
+  {
+   "hanja": "李明漢",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "이명한"
+  }
+ ],
+ "SJW-A17110220-00800": [
+  {
+   "hanja": "金壽賢",
+   "tag": "PER",
+   "score": 0.9928,
+   "kb_korean": "김수현"
+  },
+  {
+   "hanja": "成以性",
+   "tag": "PER",
+   "score": 0.9914,
+   "kb_korean": "성이성"
+  },
+  {
+   "hanja": "安時賢",
+   "tag": "PER",
+   "score": 0.9892,
+   "kb_korean": "안시현"
+  },
+  {
+   "hanja": "柳",
+   "tag": "PER",
+   "score": 0.976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李克仁",
+   "tag": "PER",
+   "score": 0.9867,
+   "kb_korean": "이극인"
+  },
+  {
+   "hanja": "李䅘",
+   "tag": "PER",
+   "score": 0.9849,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李晩榮",
+   "tag": "PER",
+   "score": 0.9406,
+   "kb_korean": "이만영"
+  },
+  {
+   "hanja": "具仁垕",
+   "tag": "PER",
+   "score": 0.9925,
+   "kb_korean": "구인후"
+  },
+  {
+   "hanja": "柳道三",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": "유도삼"
+  },
+  {
+   "hanja": "綾川君",
+   "tag": "PER",
+   "score": 0.9927,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A06020160-01000": [
+  {
+   "hanja": "金尙憲",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "김상헌"
+  }
+ ],
+ "SJW-A25100160-02300": [
+  {
+   "hanja": "景奭",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09090070-00700": [
+  {
+   "hanja": "李淑鎭",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A21100110-01000": [
+  {
+   "hanja": "韓巨元",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳達",
+   "tag": "PER",
+   "score": 0.9911,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A18040160-00500": [
+  {
+   "hanja": "金鋿",
+   "tag": "PER",
+   "score": 0.9828,
+   "kb_korean": "김상"
+  },
+  {
+   "hanja": "趙絅",
+   "tag": "PER",
+   "score": 0.9928,
+   "kb_korean": "조경"
+  },
+  {
+   "hanja": "忠淸道",
+   "tag": "LOC",
+   "score": 0.9984,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪州",
+   "tag": "LOC",
+   "score": 0.9985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳景緝",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "유경집"
+  },
+  {
+   "hanja": "京畿",
+   "tag": "LOC",
+   "score": 0.9926,
+   "kb_korean": null
+  },
+  {
+   "hanja": "楊州",
+   "tag": "LOC",
+   "score": 0.9978,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭攸",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": "정유"
+  },
+  {
+   "hanja": "慶尙道",
+   "tag": "LOC",
+   "score": 0.9986,
+   "kb_korean": null
+  },
+  {
+   "hanja": "豐基",
+   "tag": "LOC",
+   "score": 0.9976,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李彬",
+   "tag": "PER",
+   "score": 0.9925,
+   "kb_korean": "이빈"
+  },
+  {
+   "hanja": "全羅道",
+   "tag": "LOC",
+   "score": 0.9983,
+   "kb_korean": null
+  },
+  {
+   "hanja": "康津",
+   "tag": "LOC",
+   "score": 0.9982,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A10030200-01000": [
+  {
+   "hanja": "姜弘重",
+   "tag": "PER",
+   "score": 0.994,
+   "kb_korean": "강홍중"
+  },
+  {
+   "hanja": "鄭弘溟",
+   "tag": "PER",
+   "score": 0.9954,
+   "kb_korean": "정홍명"
+  },
+  {
+   "hanja": "柳穎",
+   "tag": "PER",
+   "score": 0.9931,
+   "kb_korean": "유영"
+  }
+ ],
+ "SJW-A19080240-00300": [
+  {
+   "hanja": "李溟",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": "이명"
+  },
+  {
+   "hanja": "沈演",
+   "tag": "PER",
+   "score": 0.9955,
+   "kb_korean": "심연"
+  }
+ ],
+ "SJW-A25120010-00300": [
+  {
+   "hanja": "金自點",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "김자점"
+  },
+  {
+   "hanja": "趙絅",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": "조경"
+  },
+  {
+   "hanja": "金光煜",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "김광욱"
+  }
+ ],
+ "SJW-A13010290-00400": [
+  {
+   "hanja": "崔惠吉",
+   "tag": "PER",
+   "score": 0.9893,
+   "kb_korean": "최혜길"
+  },
+  {
+   "hanja": "鄭百昌",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": "정백창"
+  },
+  {
+   "hanja": "徐景雨",
+   "tag": "PER",
+   "score": 0.9891,
+   "kb_korean": "서경우"
+  },
+  {
+   "hanja": "李景仁",
+   "tag": "PER",
+   "score": 0.9963,
+   "kb_korean": "이경인"
+  },
+  {
+   "hanja": "鄭世矩",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": "정세구"
+  },
+  {
+   "hanja": "朴明榑",
+   "tag": "PER",
+   "score": 0.992,
+   "kb_korean": "박명부"
+  }
+ ],
+ "SJW-A16010110-01900": [
+  {
+   "hanja": "金光煜",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "김광욱"
+  },
+  {
+   "hanja": "潭陽",
+   "tag": "LOC",
+   "score": 0.9836,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A26070230-00500": [
+  {
+   "hanja": "趙絅",
+   "tag": "PER",
+   "score": 0.9908,
+   "kb_korean": "조경"
+  },
+  {
+   "hanja": "柳慶昌",
+   "tag": "PER",
+   "score": 0.9901,
+   "kb_korean": "유경창"
+  },
+  {
+   "hanja": "梁曼容",
+   "tag": "PER",
+   "score": 0.9936,
+   "kb_korean": "양만용"
+  },
+  {
+   "hanja": "丁彦璧",
+   "tag": "PER",
+   "score": 0.994,
+   "kb_korean": "정언벽"
+  },
+  {
+   "hanja": "鄭攸",
+   "tag": "PER",
+   "score": 0.9919,
+   "kb_korean": "정유"
+  },
+  {
+   "hanja": "任重",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "임중"
+  },
+  {
+   "hanja": "李惟碩",
+   "tag": "PER",
+   "score": 0.9939,
+   "kb_korean": "이유석"
+  },
+  {
+   "hanja": "辛生",
+   "tag": "PER",
+   "score": 0.9812,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17120260-00500": [
+  {
+   "hanja": "金堉",
+   "tag": "PER",
+   "score": 0.9807,
+   "kb_korean": "김육"
+  },
+  {
+   "hanja": "黃海",
+   "tag": "LOC",
+   "score": 0.9834,
+   "kb_korean": null
+  },
+  {
+   "hanja": "江",
+   "tag": "LOC",
+   "score": 0.9873,
+   "kb_korean": null
+  },
+  {
+   "hanja": "咸",
+   "tag": "LOC",
+   "score": 0.99,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22050200-00900": [
+  {
+   "hanja": "羅永祿",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13020230-00900": [
+  {
+   "hanja": "沈之漢",
+   "tag": "PER",
+   "score": 0.9987,
+   "kb_korean": "심지한"
+  },
+  {
+   "hanja": "金炯",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13090070-00600": [
+  {
+   "hanja": "申得淵",
+   "tag": "PER",
+   "score": 0.9701,
+   "kb_korean": "신득연"
+  },
+  {
+   "hanja": "任絖",
+   "tag": "PER",
+   "score": 0.9501,
+   "kb_korean": "임광"
+  },
+  {
+   "hanja": "金元立",
+   "tag": "PER",
+   "score": 0.9708,
+   "kb_korean": "김원립"
+  }
+ ],
+ "SJW-A03110240-00300": [
+  {
+   "hanja": "睦大欽",
+   "tag": "PER",
+   "score": 0.9844,
+   "kb_korean": "목대흠"
+  }
+ ],
+ "SJW-A13060150-02000": [
+  {
+   "hanja": "崔葕",
+   "tag": "PER",
+   "score": 0.9169,
+   "kb_korean": "최연"
+  },
+  {
+   "hanja": "任絖",
+   "tag": "PER",
+   "score": 0.9363,
+   "kb_korean": "임광"
+  }
+ ],
+ "SJW-A12120280-00500": [
+  {
+   "hanja": "徐景雨",
+   "tag": "PER",
+   "score": 0.9882,
+   "kb_korean": "서경우"
+  },
+  {
+   "hanja": "胡",
+   "tag": "LOC",
+   "score": 0.9192,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13090230-00200": [
+  {
+   "hanja": "具鳳瑞",
+   "tag": "PER",
+   "score": 0.9698,
+   "kb_korean": "구봉서"
+  }
+ ],
+ "SJW-A07020280-04500": [
+  {
+   "hanja": "兪伯曾",
+   "tag": "PER",
+   "score": 0.9512,
+   "kb_korean": "유백증"
+  }
+ ],
+ "SJW-A11100140-03000": [
+  {
+   "hanja": "李行遠",
+   "tag": "PER",
+   "score": 0.979,
+   "kb_korean": "이행원"
+  }
+ ],
+ "SJW-A03090230-00200": [
+  {
+   "hanja": "李敏求",
+   "tag": "PER",
+   "score": 0.9822,
+   "kb_korean": "이민구"
+  },
+  {
+   "hanja": "宗廟",
+   "tag": "LOC",
+   "score": 0.6313,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A07120180-02200": [
+  {
+   "hanja": "韓好古",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A11060040-01800": [
+  {
+   "hanja": "金堉",
+   "tag": "PER",
+   "score": 0.9508,
+   "kb_korean": "김육"
+  },
+  {
+   "hanja": "任都司",
+   "tag": "PER",
+   "score": 0.8854,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A04040240-00900": [
+  {
+   "hanja": "趙翼",
+   "tag": "PER",
+   "score": 0.91,
+   "kb_korean": "조익"
+  }
+ ],
+ "SJW-A03020090-00200": [
+  {
+   "hanja": "鄭廣成",
+   "tag": "PER",
+   "score": 0.9523,
+   "kb_korean": "정광성"
+  }
+ ],
+ "SJW-A13020020-01300": [],
+ "SJW-A06090110-00300": [],
+ "SJW-A13090120-00700": [
+  {
+   "hanja": "申得淵",
+   "tag": "PER",
+   "score": 0.9892,
+   "kb_korean": "신득연"
+  }
+ ],
+ "SJW-A11100200-01300": [
+  {
+   "hanja": "沈",
+   "tag": "PER",
+   "score": 0.9655,
+   "kb_korean": null
+  },
+  {
+   "hanja": "珙",
+   "tag": "PER",
+   "score": 0.9876,
+   "kb_korean": "윤공"
+  }
+ ],
+ "SJW-A04100140-00500": [
+  {
+   "hanja": "金蓍國",
+   "tag": "PER",
+   "score": 0.9831,
+   "kb_korean": "김시국"
+  }
+ ],
+ "SJW-A03020060-01500": [
+  {
+   "hanja": "羅萬甲",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "나만갑"
+  },
+  {
+   "hanja": "李景奭",
+   "tag": "PER",
+   "score": 0.9942,
+   "kb_korean": "이경석"
+  },
+  {
+   "hanja": "珙",
+   "tag": "PER",
+   "score": 0.9934,
+   "kb_korean": "윤공"
+  }
+ ],
+ "SJW-A04040190-00200": [
+  {
+   "hanja": "閔應恢",
+   "tag": "PER",
+   "score": 0.9911,
+   "kb_korean": "민응회"
+  },
+  {
+   "hanja": "李景曾",
+   "tag": "PER",
+   "score": 0.9913,
+   "kb_korean": "이경증"
+  }
+ ],
+ "SJW-A03050180-02300": [
+  {
+   "hanja": "辛啓榮",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "신계영"
+  },
+  {
+   "hanja": "表廷老",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": "표정로"
+  },
+  {
+   "hanja": "朴炡",
+   "tag": "PER",
+   "score": 0.9949,
+   "kb_korean": "박정"
+  }
+ ],
+ "SJW-A16050070-01000": [
+  {
+   "hanja": "尹昕",
+   "tag": "PER",
+   "score": 0.9956,
+   "kb_korean": "윤흔"
+  },
+  {
+   "hanja": "崔鳴吉",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": "최명길"
+  },
+  {
+   "hanja": "周",
+   "tag": "LOC",
+   "score": 0.7229,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A04080200-01000": [
+  {
+   "hanja": "趙邦直",
+   "tag": "PER",
+   "score": 0.9941,
+   "kb_korean": "조방직"
+  }
+ ],
+ "SJW-A23070290-00400": [
+  {
+   "hanja": "北京",
+   "tag": "LOC",
+   "score": 0.874,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9794,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金世濂",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "김세렴"
+  },
+  {
+   "hanja": "海西",
+   "tag": "LOC",
+   "score": 0.7406,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平安道",
+   "tag": "LOC",
+   "score": 0.9727,
+   "kb_korean": null
+  },
+  {
+   "hanja": "黃海道",
+   "tag": "LOC",
+   "score": 0.9782,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19060240-00900": [
+  {
+   "hanja": "柳廷益",
+   "tag": "PER",
+   "score": 0.9959,
+   "kb_korean": "유정익"
+  },
+  {
+   "hanja": "瀋",
+   "tag": "LOC",
+   "score": 0.7703,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17080100-00100": [
+  {
+   "hanja": "昌慶宮",
+   "tag": "LOC",
+   "score": 0.9611,
+   "kb_korean": null
+  },
+  {
+   "hanja": "濟州",
+   "tag": "LOC",
+   "score": 0.8792,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴守弘",
+   "tag": "PER",
+   "score": 0.7983,
+   "kb_korean": "박수홍"
+  },
+  {
+   "hanja": "周得瑞",
+   "tag": "PER",
+   "score": 0.7108,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.8479,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A16010070-01600": [
+  {
+   "hanja": "任絖",
+   "tag": "PER",
+   "score": 0.9959,
+   "kb_korean": "임광"
+  }
+ ],
+ "SJW-A07070180-00900": [
+  {
+   "hanja": "金瑬",
+   "tag": "PER",
+   "score": 0.995,
+   "kb_korean": "김류"
+  },
+  {
+   "hanja": "萬甲",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "沈諿",
+   "tag": "PER",
+   "score": 0.9936,
+   "kb_korean": "심집"
+  }
+ ],
+ "SJW-A20110100-00100": [
+  {
+   "hanja": "昌慶宮",
+   "tag": "LOC",
+   "score": 0.9766,
+   "kb_korean": null
+  },
+  {
+   "hanja": "林慶業",
+   "tag": "PER",
+   "score": 0.9244,
+   "kb_korean": "임경업"
+  },
+  {
+   "hanja": "楊州",
+   "tag": "LOC",
+   "score": 0.9536,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李葳",
+   "tag": "PER",
+   "score": 0.9363,
+   "kb_korean": null
+  },
+  {
+   "hanja": "京畿",
+   "tag": "LOC",
+   "score": 0.9584,
+   "kb_korean": null
+  },
+  {
+   "hanja": "慶業",
+   "tag": "PER",
+   "score": 0.9669,
+   "kb_korean": "박경업"
+  },
+  {
+   "hanja": "梅還",
+   "tag": "PER",
+   "score": 0.9879,
+   "kb_korean": null
+  },
+  {
+   "hanja": "福只",
+   "tag": "PER",
+   "score": 0.9818,
+   "kb_korean": null
+  },
+  {
+   "hanja": "黃海",
+   "tag": "LOC",
+   "score": 0.985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金郊站",
+   "tag": "LOC",
+   "score": 0.9805,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平山",
+   "tag": "LOC",
+   "score": 0.9881,
+   "kb_korean": null
+  },
+  {
+   "hanja": "江陰縣",
+   "tag": "LOC",
+   "score": 0.9694,
+   "kb_korean": null
+  },
+  {
+   "hanja": "江陰",
+   "tag": "LOC",
+   "score": 0.9883,
+   "kb_korean": null
+  },
+  {
+   "hanja": "林賚",
+   "tag": "PER",
+   "score": 0.9793,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A04040260-01700": [
+  {
+   "hanja": "尹衡彦",
+   "tag": "PER",
+   "score": 0.9987,
+   "kb_korean": "윤형언"
+  },
+  {
+   "hanja": "鄭世矩",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": "정세구"
+  },
+  {
+   "hanja": "閔應恢",
+   "tag": "PER",
+   "score": 0.999,
+   "kb_korean": "민응회"
+  },
+  {
+   "hanja": "鄭掌令",
+   "tag": "PER",
+   "score": 0.9858,
+   "kb_korean": null
+  },
+  {
+   "hanja": "閔應亨",
+   "tag": "PER",
+   "score": 0.9987,
+   "kb_korean": "민응형"
+  },
+  {
+   "hanja": "李景義",
+   "tag": "PER",
+   "score": 0.9989,
+   "kb_korean": "이경의"
+  }
+ ],
+ "SJW-A07041090-00700": [
+  {
+   "hanja": "南斗瞻",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": "남두첨"
+  },
+  {
+   "hanja": "平安道",
+   "tag": "LOC",
+   "score": 0.9969,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平壤",
+   "tag": "LOC",
+   "score": 0.9942,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李永式",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "이영식"
+  },
+  {
+   "hanja": "成川",
+   "tag": "LOC",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳秩",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "유질"
+  },
+  {
+   "hanja": "定州",
+   "tag": "LOC",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "黃用正",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": "황용정"
+  },
+  {
+   "hanja": "永柔",
+   "tag": "LOC",
+   "score": 0.9949,
+   "kb_korean": null
+  },
+  {
+   "hanja": "魏廷喆",
+   "tag": "PER",
+   "score": 0.993,
+   "kb_korean": "위정철"
+  },
+  {
+   "hanja": "熙川",
+   "tag": "LOC",
+   "score": 0.993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳希培",
+   "tag": "PER",
+   "score": 0.993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "黃海道",
+   "tag": "LOC",
+   "score": 0.9977,
+   "kb_korean": null
+  },
+  {
+   "hanja": "海州",
+   "tag": "LOC",
+   "score": 0.996,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴簉",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": "박추"
+  },
+  {
+   "hanja": "延安",
+   "tag": "LOC",
+   "score": 0.993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "申得淵",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": "신득연"
+  },
+  {
+   "hanja": "遂安",
+   "tag": "LOC",
+   "score": 0.9963,
+   "kb_korean": null
+  },
+  {
+   "hanja": "權濬",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安岳",
+   "tag": "LOC",
+   "score": 0.995,
+   "kb_korean": null
+  },
+  {
+   "hanja": "羅德憲",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "나덕헌"
+  },
+  {
+   "hanja": "鳳山",
+   "tag": "LOC",
+   "score": 0.9945,
+   "kb_korean": null
+  },
+  {
+   "hanja": "慶申復",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": null
+  },
+  {
+   "hanja": "長連",
+   "tag": "LOC",
+   "score": 0.9877,
+   "kb_korean": null
+  },
+  {
+   "hanja": "盧希聖",
+   "tag": "PER",
+   "score": 0.9946,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22050290-00300": [
+  {
+   "hanja": "廣州",
+   "tag": "LOC",
+   "score": 0.9873,
+   "kb_korean": null
+  },
+  {
+   "hanja": "南漢",
+   "tag": "LOC",
+   "score": 0.9607,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A23080150-00700": [
+  {
+   "hanja": "孝善[李善]",
+   "tag": "PER",
+   "score": 0.9728,
+   "kb_korean": null
+  },
+  {
+   "hanja": "乺伊",
+   "tag": "PER",
+   "score": 0.9969,
+   "kb_korean": null
+  },
+  {
+   "hanja": "昌德宮",
+   "tag": "LOC",
+   "score": 0.97,
+   "kb_korean": null
+  },
+  {
+   "hanja": "立伊",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李尙稷",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "이상직"
+  },
+  {
+   "hanja": "李善",
+   "tag": "PER",
+   "score": 0.9847,
+   "kb_korean": "이선"
+  }
+ ],
+ "SJW-A07120220-00500": [
+  {
+   "hanja": "兪省曾",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": "유성증"
+  },
+  {
+   "hanja": "榮川",
+   "tag": "LOC",
+   "score": 0.9937,
+   "kb_korean": null
+  },
+  {
+   "hanja": "曺明勖",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安東",
+   "tag": "LOC",
+   "score": 0.9934,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安城",
+   "tag": "LOC",
+   "score": 0.995,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭承澤",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": null
+  },
+  {
+   "hanja": "文郁",
+   "tag": "PER",
+   "score": 0.9689,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A21100100-01000": [
+  {
+   "hanja": "玄頊",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": null
+  },
+  {
+   "hanja": "江界",
+   "tag": "LOC",
+   "score": 0.9957,
+   "kb_korean": null
+  },
+  {
+   "hanja": "滿浦",
+   "tag": "LOC",
+   "score": 0.9954,
+   "kb_korean": null
+  },
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9858,
+   "kb_korean": null
+  },
+  {
+   "hanja": "伐登浦",
+   "tag": "LOC",
+   "score": 0.9925,
+   "kb_korean": null
+  },
+  {
+   "hanja": "伐登",
+   "tag": "LOC",
+   "score": 0.9894,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03040080-00500": [
+  {
+   "hanja": "全湜",
+   "tag": "PER",
+   "score": 0.9852,
+   "kb_korean": "전식"
+  },
+  {
+   "hanja": "隆政殿",
+   "tag": "LOC",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "思政殿",
+   "tag": "LOC",
+   "score": 0.9941,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A27010260-00900": [
+  {
+   "hanja": "斗杓",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": "원두표"
+  },
+  {
+   "hanja": "時昉",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": "이시방"
+  },
+  {
+   "hanja": "興一",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "한흥일"
+  }
+ ],
+ "SJW-A03080180-00900": [
+  {
+   "hanja": "姜大進",
+   "tag": "PER",
+   "score": 0.9957,
+   "kb_korean": "강대진"
+  },
+  {
+   "hanja": "李愖",
+   "tag": "PER",
+   "score": 0.9955,
+   "kb_korean": "이심"
+  },
+  {
+   "hanja": "奇協",
+   "tag": "PER",
+   "score": 0.9973,
+   "kb_korean": "기협"
+  },
+  {
+   "hanja": "沈侻",
+   "tag": "PER",
+   "score": 0.9959,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13110080-01200": [
+  {
+   "hanja": "柳景緝",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "유경집"
+  },
+  {
+   "hanja": "軍威",
+   "tag": "LOC",
+   "score": 0.9871,
+   "kb_korean": null
+  },
+  {
+   "hanja": "申起漢",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金應祖",
+   "tag": "PER",
+   "score": 0.9983,
+   "kb_korean": "김응조"
+  }
+ ],
+ "SJW-A16050140-01200": [
+  {
+   "hanja": "崔有淵",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": "최유연"
+  },
+  {
+   "hanja": "藍浦",
+   "tag": "LOC",
+   "score": 0.9915,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴安仁",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": null
+  },
+  {
+   "hanja": "命長",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崔有海",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "최유해"
+  }
+ ],
+ "SJW-A21060050-00800": [
+  {
+   "hanja": "洪茂績",
+   "tag": "PER",
+   "score": 0.993,
+   "kb_korean": "홍무적"
+  },
+  {
+   "hanja": "具元悌",
+   "tag": "PER",
+   "score": 0.993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "閔馨男",
+   "tag": "PER",
+   "score": 0.9908,
+   "kb_korean": "민형남"
+  },
+  {
+   "hanja": "李必崇",
+   "tag": "PER",
+   "score": 0.9841,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金蓍國",
+   "tag": "PER",
+   "score": 0.989,
+   "kb_korean": "김시국"
+  }
+ ],
+ "SJW-A21100020-00300": [
+  {
+   "hanja": "南別宮",
+   "tag": "LOC",
+   "score": 0.8004,
+   "kb_korean": null
+  },
+  {
+   "hanja": "三",
+   "tag": "LOC",
+   "score": 0.5978,
+   "kb_korean": null
+  },
+  {
+   "hanja": "門",
+   "tag": "LOC",
+   "score": 0.5667,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A16070100-00400": [
+  {
+   "hanja": "三田渡",
+   "tag": "LOC",
+   "score": 0.988,
+   "kb_korean": null
+  },
+  {
+   "hanja": "淸國",
+   "tag": "LOC",
+   "score": 0.9888,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": null
+  },
+  {
+   "hanja": "淸",
+   "tag": "LOC",
+   "score": 0.9477,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17060220-02000": [],
+ "SJW-A13090110-00900": [
+  {
+   "hanja": "尹集",
+   "tag": "PER",
+   "score": 0.9941,
+   "kb_korean": "윤집"
+  },
+  {
+   "hanja": "金尙憲",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "김상헌"
+  }
+ ],
+ "SJW-A27040220-00600": [
+  {
+   "hanja": "金南重",
+   "tag": "PER",
+   "score": 0.9942,
+   "kb_korean": "김남중"
+  },
+  {
+   "hanja": "完川君",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崔來吉",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "최내길"
+  }
+ ],
+ "SJW-A03040250-00600": [
+  {
+   "hanja": "趙翼",
+   "tag": "PER",
+   "score": 0.9834,
+   "kb_korean": "조익"
+  }
+ ],
+ "SJW-A12100020-00300": [
+  {
+   "hanja": "平安道",
+   "tag": "LOC",
+   "score": 0.9954,
+   "kb_korean": null
+  },
+  {
+   "hanja": "安信一",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": "안신일"
+  }
+ ],
+ "SJW-A17080260-02300": [
+  {
+   "hanja": "申翊亮",
+   "tag": "PER",
+   "score": 0.989,
+   "kb_korean": "신익량"
+  },
+  {
+   "hanja": "鄭致和",
+   "tag": "PER",
+   "score": 0.9825,
+   "kb_korean": "정치화"
+  },
+  {
+   "hanja": "高原",
+   "tag": "LOC",
+   "score": 0.9898,
+   "kb_korean": null
+  },
+  {
+   "hanja": "張自好",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": "장자호"
+  }
+ ],
+ "SJW-A06010250-01000": [
+  {
+   "hanja": "洪靌",
+   "tag": "PER",
+   "score": 0.9965,
+   "kb_korean": null
+  },
+  {
+   "hanja": "辛慶英",
+   "tag": "PER",
+   "score": 0.9981,
+   "kb_korean": "신경영"
+  },
+  {
+   "hanja": "原州",
+   "tag": "LOC",
+   "score": 0.9961,
+   "kb_korean": null
+  },
+  {
+   "hanja": "橫城",
+   "tag": "LOC",
+   "score": 0.9942,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李胤男",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "이윤남"
+  }
+ ],
+ "SJW-A07030200-01000": [
+  {
+   "hanja": "李景奭",
+   "tag": "PER",
+   "score": 0.9939,
+   "kb_korean": "이경석"
+  },
+  {
+   "hanja": "韓汝稷[韓汝溭]",
+   "tag": "PER",
+   "score": 0.9931,
+   "kb_korean": null
+  },
+  {
+   "hanja": "袁經略",
+   "tag": "PER",
+   "score": 0.993,
+   "kb_korean": null
+  },
+  {
+   "hanja": "遼",
+   "tag": "LOC",
+   "score": 0.8961,
+   "kb_korean": null
+  },
+  {
+   "hanja": "毛",
+   "tag": "PER",
+   "score": 0.9826,
+   "kb_korean": null
+  },
+  {
+   "hanja": "旅順",
+   "tag": "LOC",
+   "score": 0.9934,
+   "kb_korean": null
+  },
+  {
+   "hanja": "仁川",
+   "tag": "LOC",
+   "score": 0.9933,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A09040190-00500": [
+  {
+   "hanja": "爾瞻",
+   "tag": "PER",
+   "score": 0.9915,
+   "kb_korean": "이이첨"
+  }
+ ],
+ "SJW-A26010020-00600": [
+  {
+   "hanja": "南重晦",
+   "tag": "PER",
+   "score": 0.9978,
+   "kb_korean": "남중회"
+  }
+ ],
+ "SJW-A08090130-00500": [
+  {
+   "hanja": "吳允謙",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": "오윤겸"
+  },
+  {
+   "hanja": "淸川",
+   "tag": "LOC",
+   "score": 0.9932,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A21080250-00800": [],
+ "SJW-A21010220-00500": [
+  {
+   "hanja": "李行遠",
+   "tag": "PER",
+   "score": 0.9977,
+   "kb_korean": "이행원"
+  }
+ ],
+ "SJW-A05050180-00400": [
+  {
+   "hanja": "金尙憲",
+   "tag": "PER",
+   "score": 0.9982,
+   "kb_korean": "김상헌"
+  },
+  {
+   "hanja": "東安門",
+   "tag": "LOC",
+   "score": 0.9946,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A17070210-00400": [],
+ "SJW-A10050290-01100": [
+  {
+   "hanja": "李㬅[李曼]",
+   "tag": "PER",
+   "score": 0.9884,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崔惠吉",
+   "tag": "PER",
+   "score": 0.996,
+   "kb_korean": "최혜길"
+  },
+  {
+   "hanja": "尹孝永",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "윤효영"
+  }
+ ],
+ "SJW-A03110080-01100": [
+  {
+   "hanja": "鄭世矩",
+   "tag": "PER",
+   "score": 0.9967,
+   "kb_korean": "정세구"
+  },
+  {
+   "hanja": "文晦",
+   "tag": "PER",
+   "score": 0.997,
+   "kb_korean": "문회"
+  },
+  {
+   "hanja": "晦",
+   "tag": "PER",
+   "score": 0.9946,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李景憲",
+   "tag": "PER",
+   "score": 0.9925,
+   "kb_korean": "이경헌"
+  },
+  {
+   "hanja": "洪",
+   "tag": "PER",
+   "score": 0.9262,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A22010040-00500": [],
+ "SJW-A08120030-00300": [
+  {
+   "hanja": "李行健",
+   "tag": "PER",
+   "score": 0.9976,
+   "kb_korean": "이행건"
+  }
+ ],
+ "SJW-A16020160-00200": [
+  {
+   "hanja": "江華",
+   "tag": "LOC",
+   "score": 0.9761,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金藎國",
+   "tag": "PER",
+   "score": 0.9972,
+   "kb_korean": "김신국"
+  }
+ ],
+ "SJW-A16090070-00800": [
+  {
+   "hanja": "許啓",
+   "tag": "PER",
+   "score": 0.9267,
+   "kb_korean": "허계"
+  },
+  {
+   "hanja": "京畿",
+   "tag": "LOC",
+   "score": 0.9513,
+   "kb_korean": null
+  },
+  {
+   "hanja": "京江",
+   "tag": "LOC",
+   "score": 0.6297,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05050270-00300": [
+  {
+   "hanja": "吳䎘",
+   "tag": "PER",
+   "score": 0.989,
+   "kb_korean": "오숙"
+  },
+  {
+   "hanja": "胡",
+   "tag": "LOC",
+   "score": 0.9475,
+   "kb_korean": null
+  },
+  {
+   "hanja": "原昌君",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A19020160-00400": [
+  {
+   "hanja": "義州",
+   "tag": "LOC",
+   "score": 0.996,
+   "kb_korean": null
+  },
+  {
+   "hanja": "瀋陽",
+   "tag": "LOC",
+   "score": 0.9931,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05120250-00600": [
+  {
+   "hanja": "李胤男",
+   "tag": "PER",
+   "score": 0.9688,
+   "kb_korean": "이윤남"
+  },
+  {
+   "hanja": "辛慶英",
+   "tag": "PER",
+   "score": 0.9835,
+   "kb_korean": "신경영"
+  },
+  {
+   "hanja": "豐寧君",
+   "tag": "PER",
+   "score": 0.9808,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪靌",
+   "tag": "PER",
+   "score": 0.9771,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鰲山君",
+   "tag": "PER",
+   "score": 0.9754,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李擢男",
+   "tag": "PER",
+   "score": 0.9764,
+   "kb_korean": "이탁남"
+  },
+  {
+   "hanja": "綾城",
+   "tag": "LOC",
+   "score": 0.9563,
+   "kb_korean": null
+  },
+  {
+   "hanja": "李順命",
+   "tag": "PER",
+   "score": 0.99,
+   "kb_korean": "이순명"
+  }
+ ],
+ "SJW-A05060230-00400": [
+  {
+   "hanja": "張晩",
+   "tag": "PER",
+   "score": 0.9961,
+   "kb_korean": "장만"
+  },
+  {
+   "hanja": "金搢",
+   "tag": "PER",
+   "score": 0.9962,
+   "kb_korean": "김진"
+  },
+  {
+   "hanja": "朴惟健",
+   "tag": "PER",
+   "score": 0.9948,
+   "kb_korean": "박유건"
+  }
+ ],
+ "SJW-A07060280-00300": [
+  {
+   "hanja": "平安",
+   "tag": "LOC",
+   "score": 0.9748,
+   "kb_korean": null
+  },
+  {
+   "hanja": "宣川",
+   "tag": "LOC",
+   "score": 0.9872,
+   "kb_korean": null
+  },
+  {
+   "hanja": "毛都督",
+   "tag": "PER",
+   "score": 0.9625,
+   "kb_korean": null
+  },
+  {
+   "hanja": "張大秋",
+   "tag": "PER",
+   "score": 0.9932,
+   "kb_korean": null
+  },
+  {
+   "hanja": "毛文龍",
+   "tag": "PER",
+   "score": 0.9859,
+   "kb_korean": "모문룡"
+  },
+  {
+   "hanja": "袁",
+   "tag": "PER",
+   "score": 0.985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "門",
+   "tag": "PER",
+   "score": 0.5827,
+   "kb_korean": null
+  },
+  {
+   "hanja": "崇煥",
+   "tag": "PER",
+   "score": 0.7876,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴鼎賢",
+   "tag": "PER",
+   "score": 0.8,
+   "kb_korean": "박정현"
+  }
+ ],
+ "SJW-A26100290-00300": [
+  {
+   "hanja": "金弘澤",
+   "tag": "PER",
+   "score": 0.882,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A07030070-00500": [
+  {
+   "hanja": "毛文龍",
+   "tag": "PER",
+   "score": 0.9972,
+   "kb_korean": "모문룡"
+  }
+ ],
+ "SJW-A18050210-02000": [
+  {
+   "hanja": "洪處濬",
+   "tag": "PER",
+   "score": 0.9995,
+   "kb_korean": "홍처준"
+  },
+  {
+   "hanja": "成",
+   "tag": "PER",
+   "score": 0.9415,
+   "kb_korean": null
+  },
+  {
+   "hanja": "命亨",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": "홍명형"
+  },
+  {
+   "hanja": "金尙容",
+   "tag": "PER",
+   "score": 0.9989,
+   "kb_korean": "김상용"
+  },
+  {
+   "hanja": "李時稷",
+   "tag": "PER",
+   "score": 0.9992,
+   "kb_korean": "이시직"
+  },
+  {
+   "hanja": "仁川",
+   "tag": "LOC",
+   "score": 0.9941,
+   "kb_korean": null
+  },
+  {
+   "hanja": "紫燕島",
+   "tag": "LOC",
+   "score": 0.9926,
+   "kb_korean": null
+  },
+  {
+   "hanja": "朴知警",
+   "tag": "PER",
+   "score": 0.9985,
+   "kb_korean": null
+  },
+  {
+   "hanja": "知警",
+   "tag": "PER",
+   "score": 0.9942,
+   "kb_korean": null
+  },
+  {
+   "hanja": "金",
+   "tag": "PER",
+   "score": 0.9972,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A08040170-01000": [
+  {
+   "hanja": "唐",
+   "tag": "LOC",
+   "score": 0.9938,
+   "kb_korean": null
+  },
+  {
+   "hanja": "憲宗",
+   "tag": "PER",
+   "score": 0.9971,
+   "kb_korean": null
+  },
+  {
+   "hanja": "淮西",
+   "tag": "LOC",
+   "score": 0.9759,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13070220-00900": [
+  {
+   "hanja": "慶尙道",
+   "tag": "LOC",
+   "score": 0.9954,
+   "kb_korean": null
+  },
+  {
+   "hanja": "兪伯曾",
+   "tag": "PER",
+   "score": 0.9974,
+   "kb_korean": "유백증"
+  },
+  {
+   "hanja": "新羅",
+   "tag": "LOC",
+   "score": 0.994,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A06090170-01000": [
+  {
+   "hanja": "曇華",
+   "tag": "PER",
+   "score": 0.9937,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭佐郞",
+   "tag": "PER",
+   "score": 0.9424,
+   "kb_korean": null
+  },
+  {
+   "hanja": "原州",
+   "tag": "LOC",
+   "score": 0.9954,
+   "kb_korean": null
+  },
+  {
+   "hanja": "河室院",
+   "tag": "LOC",
+   "score": 0.9751,
+   "kb_korean": null
+  },
+  {
+   "hanja": "江原",
+   "tag": "LOC",
+   "score": 0.9854,
+   "kb_korean": null
+  },
+  {
+   "hanja": "慶尙道",
+   "tag": "LOC",
+   "score": 0.996,
+   "kb_korean": null
+  },
+  {
+   "hanja": "權大宗",
+   "tag": "PER",
+   "score": 0.9942,
+   "kb_korean": null
+  },
+  {
+   "hanja": "丹邱驛",
+   "tag": "LOC",
+   "score": 0.9005,
+   "kb_korean": null
+  },
+  {
+   "hanja": "申廷立",
+   "tag": "PER",
+   "score": 0.9813,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭沁",
+   "tag": "PER",
+   "score": 0.9889,
+   "kb_korean": "정심"
+  },
+  {
+   "hanja": "柳孝立",
+   "tag": "PER",
+   "score": 0.9898,
+   "kb_korean": "유효립"
+  },
+  {
+   "hanja": "宗善",
+   "tag": "PER",
+   "score": 0.9897,
+   "kb_korean": "조종선"
+  },
+  {
+   "hanja": "忠州",
+   "tag": "LOC",
+   "score": 0.9935,
+   "kb_korean": null
+  },
+  {
+   "hanja": "閔",
+   "tag": "PER",
+   "score": 0.983,
+   "kb_korean": null
+  },
+  {
+   "hanja": "仁城君",
+   "tag": "PER",
+   "score": 0.9903,
+   "kb_korean": null
+  },
+  {
+   "hanja": "白乎",
+   "tag": "PER",
+   "score": 0.7761,
+   "kb_korean": null
+  },
+  {
+   "hanja": "秀香",
+   "tag": "PER",
+   "score": 0.9892,
+   "kb_korean": null
+  },
+  {
+   "hanja": "柳監役",
+   "tag": "PER",
+   "score": 0.8841,
+   "kb_korean": null
+  },
+  {
+   "hanja": "翼",
+   "tag": "PER",
+   "score": 0.733,
+   "kb_korean": "조익"
+  },
+  {
+   "hanja": "柳",
+   "tag": "PER",
+   "score": 0.929,
+   "kb_korean": null
+  },
+  {
+   "hanja": "白在果",
+   "tag": "PER",
+   "score": 0.8703,
+   "kb_korean": null
+  },
+  {
+   "hanja": "白乎所",
+   "tag": "PER",
+   "score": 0.7896,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A13040300-01800": [
+  {
+   "hanja": "吳允謙",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "오윤겸"
+  },
+  {
+   "hanja": "沈之漢",
+   "tag": "PER",
+   "score": 0.9903,
+   "kb_korean": "심지한"
+  },
+  {
+   "hanja": "羲",
+   "tag": "PER",
+   "score": 0.8596,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A05120070-00800": [
+  {
+   "hanja": "豐寧君",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": null
+  },
+  {
+   "hanja": "洪靌",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A08050160-00400": [
+  {
+   "hanja": "江華",
+   "tag": "LOC",
+   "score": 0.9834,
+   "kb_korean": null
+  },
+  {
+   "hanja": "宋岦",
+   "tag": "PER",
+   "score": 0.9922,
+   "kb_korean": "송립"
+  }
+ ],
+ "SJW-A18110090-01000": [
+  {
+   "hanja": "李德洙",
+   "tag": "PER",
+   "score": 0.9988,
+   "kb_korean": "이덕수"
+  },
+  {
+   "hanja": "韓亨吉",
+   "tag": "PER",
+   "score": 0.9919,
+   "kb_korean": "한형길"
+  }
+ ],
+ "SJW-A13070190-01900": [
+  {
+   "hanja": "朴頵",
+   "tag": "PER",
+   "score": 0.9945,
+   "kb_korean": "박군"
+  },
+  {
+   "hanja": "晉州",
+   "tag": "LOC",
+   "score": 0.986,
+   "kb_korean": null
+  },
+  {
+   "hanja": "錦南君",
+   "tag": "PER",
+   "score": 0.9968,
+   "kb_korean": null
+  },
+  {
+   "hanja": "鄭忠信",
+   "tag": "PER",
+   "score": 0.9975,
+   "kb_korean": "정충신"
+  }
+ ],
+ "SJW-A19030250-00500": [
+  {
+   "hanja": "文天經",
+   "tag": "PER",
+   "score": 0.9964,
+   "kb_korean": null
+  }
+ ],
+ "SJW-A03020150-01100": [
+  {
+   "hanja": "珙",
+   "tag": "PER",
+   "score": 0.9896,
+   "kb_korean": "윤공"
+  }
+ ],
+ "SJW-A10110110-00500": [
+  {
+   "hanja": "鄭之羽",
+   "tag": "PER",
+   "score": 0.9984,
+   "kb_korean": "정지우"
+  },
+  {
+   "hanja": "歸希",
+   "tag": "PER",
+   "score": 0.9935,
+   "kb_korean": null
+  },
+  {
+   "hanja": "玉伊",
+   "tag": "PER",
+   "score": 0.9958,
+   "kb_korean": null
+  },
+  {
+   "hanja": "之羽",
+   "tag": "PER",
+   "score": 0.9848,
+   "kb_korean": "정지우"
+  },
+  {
+   "hanja": "兪伯曾",
+   "tag": "PER",
+   "score": 0.9979,
+   "kb_korean": "유백증"
+  },
+  {
+   "hanja": "李弘胄",
+   "tag": "PER",
+   "score": 0.998,
+   "kb_korean": "이홍주"
+  },
+  {
+   "hanja": "朴弘耉",
+   "tag": "PER",
+   "score": 0.9936,
+   "kb_korean": "박홍구"
+  }
+ ]
+}
